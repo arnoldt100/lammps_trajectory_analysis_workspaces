@@ -13,6 +13,8 @@ These files generally do not need editing
     * md_params_metadata.json
     * md_metadata.schema.json
 
+## job_parameters.json
+
 This is a JSON file used to substitute its values into a slurm batch template file.
 
 In general a key-value data "<some_key>" : "<a_value>" will replace the text
@@ -23,12 +25,11 @@ with "00:10:00".
 
 ## Important JSON Keys for Parallelization
 
-| Key                | Description |
-| -----              | -----       |
-| "nm_frames_to_write" |  The number of frames to write to the HDF5 file. Must be an integer value. |
-| "nm_cpus_per_task  | The number of cpus to used for the backend Python multiprocessing parallelization |
-| "nm_works  | The number of workers for the backend Python multiprocessing parallelization. Set nm_workers equal nm_cpus_per_task. |
-
+| Key                  | Description                                                                                                          |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| "nm_frames_to_write" | The number of frames to write to the HDF5 file. Must be an integer value.                                            |
+| "nm_cpus_per_task    | The number of cpus to used for the backend Python multiprocessing parallelization                                    |
+| "nm_works            | The number of workers for the backend Python multiprocessing parallelization. Set nm_workers equal nm_cpus_per_task. |
 
 ## convert_dcd_hdf5_driver_via_uv.sh
 
@@ -63,5 +64,3 @@ This JSON file contains the metadata about the simulation.
 
 The JSON schema file "md_metadata.schema.json" is the validator for these
 simulation metadata files.
-
-
